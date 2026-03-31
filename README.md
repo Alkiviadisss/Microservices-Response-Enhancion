@@ -120,7 +120,7 @@ scikit-learn
 ## Usage
 
 ```bash
-python "CloudLatency-Microservices-Response-Enhancion.py"
+python "Microservices-Response-Enhancion.py"
 ```
 
 > Make sure `cloud_latency_large.csv` is in the same working directory before running.
@@ -226,7 +226,7 @@ The Mann-Whitney U test is chosen over a standard t-test because latency distrib
 ```
 .
 ├── cloud_latency_large.csv                               # Dataset
-└── CloudLatency-Microservices-Response-Enhancion.py      # Main analysis script
+└── Microservices-Response-Enhancion.py      # Main analysis script
 └── Network_Migration_Analysis.pptx                       # Presentation Report
 └── README.md
 ```
