@@ -27,7 +27,7 @@
 
 This project analyzes 350.000 cloud microservice responses latency across two network configurations — **Config X (Old Network)** vs. **Config Y (New Network)** — to determine whether the new configuration delivers significantly lower latency and to quantify the associated cost savings.
 
-The analysis covers the full pipeline:
+The analysis covers the full pipeline: 
 
 1. **Data cleaning** — null checks, zero-latency filtering, IQR outlier detection, and P99 clipping
 2. **Exploratory analysis** — latency distribution and binary failure classification
