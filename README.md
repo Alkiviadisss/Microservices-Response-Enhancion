@@ -1,4 +1,4 @@
-# ☁️ Cloud Latency & Microservices Response Optimization
+# Cloud Latency & Microservices Response Optimization
 
 > A statistical analysis and machine learning pipeline for diagnosing microservice latency, comparing network configurations, and quantifying the business cost of slow requests.
 
