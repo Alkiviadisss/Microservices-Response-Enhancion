@@ -190,7 +190,7 @@ Calculates the financial cost of slow requests (> 150ms threshold) at **$0.01 pe
 Saved Cost = Cost(Config X breaches) − Cost(Config Y breaches)
 ROI (%)    = Saved Cost / Cost(Config X breaches) × 100
 
-Result:  $94.41 saved · 93.05% cost reduction per dataset snapshot
+Result:  $94.41 saved · 93.05% cost reduction per dataset snapshot.
 ```
 
 ---
